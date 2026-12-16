@@ -23,7 +23,7 @@ Entity-Relationship Diagrams (ERDs), UML modeling diagrams, and cleaned Excel ta
 • diagrams/03-UML-Class.png — UML Class diagram outlining entity attributes and service methods
 
 
-• tables/Normalized-Schema.xlsx — Sample normalized table layout using placeholder records
+• tables/Normalized Tables.xlsx — Sample normalized table layout using placeholder records
 
 
 Note: All sample rows use synthetic placeholder data with no real student or personal details.
